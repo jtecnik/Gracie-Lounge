@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gracie | Lounge & Nightclub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">GRACIE</div>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reserve" class="nav-cta">Reserve Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg-grid">
+      <div class="hero-img hero-img-1"></div>
+      <div class="hero-img hero-img-2"></div>
+      <div class="hero-img hero-img-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1 class="hero-title">GRACIE</h1>
+      <p class="hero-tagline">Where the Night Comes Alive</p>
+      <div class="hero-actions">
+        <a href="#reserve" class="btn btn-gold">Reserve a Table</a>
+        <a href="#experience" class="btn btn-outline">Explore the Experience</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="container split-layout">
+      <div class="split-text fade-in">
+        <p class="section-label">Our Story</p>
+        <h2>A New Era of Nightlife</h2>
+        <p>
+          Gracie is more than a venue — it is an experience crafted for those who seek the extraordinary.
+          Nestled in the heart of the city, our 8,000-square-foot sanctuary fuses world-class DJ performances,
+          elevated cuisine, and a lounge culture inspired by the finest nightlife destinations in the world.
+        </p>
+        <p>
+          From the moment you arrive, every detail — the light, the sound, the taste — is designed to transport
+          you into an atmosphere of pure luxury. Gracie is your escape.
+        </p>
+        <a href="#reserve" class="btn btn-gold">Book Your Night</a>
+      </div>
+      <div class="split-visual fade-in">
+        <div class="about-img-stack">
+          <div class="about-img about-img-main"></div>
+          <div class="about-img about-img-accent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">What We Offer</p>
+        <h2>The Full Experience</h2>
+      </div>
+      <div class="cards-grid">
+
+        <div class="exp-card fade-in">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 32 Q24 18 32 32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <line x1="24" y1="10" x2="24" y2="20" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="24" cy="10" r="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>World-Class DJs</h3>
+          <p>
+            Every night, resident and guest DJs curate an immersive sonic journey — from soulful house
+            to high-energy hip-hop and electronic beats that keep the dance floor electric until dawn.
+          </p>
+        </div>
+
+        <div class="exp-card fade-in">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 36 L14 16 L24 12 L34 16 L38 36 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M18 36 L18 24 Q24 20 30 24 L30 36" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <line x1="10" y1="36" x2="38" y2="36" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Elevated Cuisine</h3>
+          <p>
+            Our kitchen delivers a refined menu of small plates, shareable bites, and signature dishes
+            designed to complement the evening — bold flavors that match the energy of the night.
+          </p>
+        </div>
+
+        <div class="exp-card fade-in">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 36 L14 22 Q14 16 24 16 Q34 16 34 22 L34 36" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <line x1="10" y1="36" x2="38" y2="36" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 16 L20 12 M28 16 L28 12" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="14" y1="26" x2="34" y2="26" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>VIP Lounges</h3>
+          <p>
+            Exclusive skybox suites and private lounge sections offer a haven of intimacy above the
+            energy below — perfect for private celebrations, corporate events, and VIP bottle service.
+          </p>
+        </div>
+
+        <div class="exp-card fade-in">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="20" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M16 20 L16 14 Q16 8 24 8 Q32 8 32 14 L32 20" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <circle cx="24" cy="30" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Premium Bar</h3>
+          <p>
+            Three fully stocked bars pour an expertly curated selection of craft cocktails, premium
+            spirits, and rare champagnes — every sip a celebration in itself.
+          </p>
+        </div>
+
+        <div class="exp-card fade-in">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="20" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M12 40 Q12 30 24 30 Q36 30 36 40" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Private Events</h3>
+          <p>
+            From milestone birthdays to brand launches, Gracie's event team crafts bespoke experiences
+            tailored to your vision — every detail handled with precision and style.
+          </p>
+        </div>
+
+        <div class="exp-card fade-in">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="24,6 28,18 40,18 30,26 34,38 24,30 14,38 18,26 8,18 20,18" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>The Dance Floor</h3>
+          <p>
+            A state-of-the-art sound system and custom lighting installation transform our main floor
+            into a visceral, full-body music experience unlike anything in the city.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EVENTS ── -->
+  <section id="events">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">What's On</p>
+        <h2>Upcoming Events</h2>
+      </div>
+      <div class="events-list">
+
+        <div class="event-row fade-in">
+          <div class="event-date">
+            <span class="event-day">FRI</span>
+            <span class="event-num">02</span>
+            <span class="event-month">MAY</span>
+          </div>
+          <div class="event-info">
+            <h3>Black & Gold Night</h3>
+            <p>Dress code: Black & Gold. Resident DJ Noire headlines a night of deep house and R&amp;B anthems.</p>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">Featured</span>
+            <a href="#reserve" class="btn btn-sm btn-gold">Get Tickets</a>
+          </div>
+        </div>
+
+        <div class="event-row fade-in">
+          <div class="event-date">
+            <span class="event-day">SAT</span>
+            <span class="event-num">03</span>
+            <span class="event-month">MAY</span>
+          </div>
+          <div class="event-info">
+            <h3>Saturday Elegance</h3>
+            <p>Our signature weekly showcase — live percussionist, premium bottle packages, and exclusive guest appearances.</p>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">Weekly</span>
+            <a href="#reserve" class="btn btn-sm btn-gold">Get Tickets</a>
+          </div>
+        </div>
+
+        <div class="event-row fade-in">
+          <div class="event-date">
+            <span class="event-day">FRI</span>
+            <span class="event-num">09</span>
+            <span class="event-month">MAY</span>
+          </div>
+          <div class="event-info">
+            <h3>Latin Heat</h3>
+            <p>Salsa, bachata, and reggaeton take over the floor. Special guest DJ from Miami brings the fire.</p>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">Special</span>
+            <a href="#reserve" class="btn btn-sm btn-gold">Get Tickets</a>
+          </div>
+        </div>
+
+        <div class="event-row fade-in">
+          <div class="event-date">
+            <span class="event-day">SAT</span>
+            <span class="event-num">10</span>
+            <span class="event-month">MAY</span>
+          </div>
+          <div class="event-info">
+            <h3>Gracie Birthday Bash</h3>
+            <p>Celebrate our anniversary with an unforgettable night — surprise performances, complimentary champagne at midnight.</p>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">Anniversary</span>
+            <a href="#reserve" class="btn btn-sm btn-gold">Get Tickets</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">The Atmosphere</p>
+        <h2>Inside Gracie</h2>
+      </div>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="g-cell g-large  g-dark1"  data-label="The Main Floor"></div>
+      <div class="g-cell g-tall   g-dark2"  data-label="VIP Lounge"></div>
+      <div class="g-cell g-small  g-dark3"  data-label="Premium Bar"></div>
+      <div class="g-cell g-small  g-dark4"  data-label="Private Suite"></div>
+      <div class="g-cell g-wide   g-dark5"  data-label="Dance Floor"></div>
+      <div class="g-cell g-medium g-dark6"  data-label="Bottle Service"></div>
+    </div>
+  </section>
+
+  <!-- ── RESERVE ── -->
+  <section id="reserve">
+    <div class="reserve-bg"></div>
+    <div class="container reserve-inner fade-in">
+      <div class="reserve-text">
+        <p class="section-label">Join Us</p>
+        <h2>Make a Reservation</h2>
+        <p>
+          Secure your table, VIP booth, or private suite at Gracie. Our concierge team will confirm
+          your booking and ensure every detail of your evening is perfectly arranged.
+        </p>
+        <div class="reserve-details">
+          <div class="reserve-detail-item">
+            <span class="detail-label">Hours</span>
+            <span class="detail-value">Thu – Sun &nbsp;|&nbsp; 9 PM – 4 AM</span>
+          </div>
+          <div class="reserve-detail-item">
+            <span class="detail-label">Dress Code</span>
+            <span class="detail-value">Smart Elegant — No Athletic Wear</span>
+          </div>
+          <div class="reserve-detail-item">
+            <span class="detail-label">Age Policy</span>
+            <span class="detail-value">21+ with Valid ID</span>
+          </div>
+        </div>
+      </div>
+      <form class="reserve-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="First Name" required />
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Last Name" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="+1 (000) 000-0000" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option value="">Select party size</option>
+              <option>1 – 2 Guests</option>
+              <option>3 – 4 Guests</option>
+              <option>5 – 8 Guests</option>
+              <option>9 – 15 Guests</option>
+              <option>Private Event (16+)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group form-group-full">
+          <label for="type">Reservation Type</label>
+          <select id="type">
+            <option value="">Select type</option>
+            <option>General Admission</option>
+            <option>VIP Table Service</option>
+            <option>Private Booth</option>
+            <option>Private Suite / Event</option>
+          </select>
+        </div>
+        <div class="form-group form-group-full">
+          <label for="notes">Special Requests</label>
+          <textarea id="notes" rows="3" placeholder="Birthdays, anniversaries, dietary needs, bottle preferences…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-full">Submit Reservation</button>
+        <div id="form-success" class="form-success hidden">
+          Thank you! Our team will be in touch within 24 hours to confirm your booking.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">GRACIE</div>
+        <p class="footer-tagline">Where the Night Comes Alive</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="TikTok" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter / X" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4l16 16M20 4 4 20"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Gracie</a></li>
+          <li><a href="#experience">The Experience</a></li>
+          <li><a href="#events">Upcoming Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Reservations</h4>
+        <ul>
+          <li><a href="#reserve">Book a Table</a></li>
+          <li><a href="#reserve">VIP Service</a></li>
+          <li><a href="#reserve">Private Events</a></li>
+          <li><a href="#reserve">Bottle Packages</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <address>
+          <p>15380 Beach Blvd<br />Westminster, CA 92683</p>
+          <p><a href="mailto:info@gracielounge.com">info@gracielounge.com</a></p>
+          <p><a href="tel:+17149304003">(714) 930-4003</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Gracie Lounge. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
